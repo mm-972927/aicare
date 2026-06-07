@@ -1,0 +1,113 @@
+# ==========================================
+# Dependencies & Package Managers
+# ==========================================
+node_modules/
+jspm_packages/
+web_modules/
+.npm/
+.eslintcache
+.stylelintcache
+yarn-error.log
+pnpm-debug.log
+
+# Python dependencies
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# Java/Maven/Gradle dependencies
+.gradle/
+build/
+target/
+*.class
+
+# ==========================================
+# Environment Variables & Secrets (CRITICAL)
+# ==========================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+*.pem
+*.key
+*.cert
+_auth
+
+# ==========================================
+# Build Outputs & Bundles
+# ==========================================
+# Frontend builds
+dist/
+build/
+out/
+.next/
+.nuxt/
+.cache/
+.parcel-cache/
+
+# Mobile builds (if doing React Native/Flutter)
+ios/DerivedData/
+ios/.xcode.env.local
+android/app/build/
+android/.gradle/
+
+# ==========================================
+# Database & Storage
+# ==========================================
+*.db
+*.sqlite
+*.sqlite3
+# Local database dumps
+*.sql
+*.dump
+# Docker volume data (if you name your local db folder 'pgdata' or 'db-data')
+pgdata/
+db-data/
+
+# ==========================================
+# Operating System Files
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ==========================================
+# IDEs and Editors
+# ==========================================
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+
+# WebStorm / IntelliJ
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ==========================================
+# Logs and Diagnostics
+# ==========================================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Serverless / Cloud tools
+.serverless/
+.aws/
+.firebase/

@@ -1,0 +1,2 @@
+{"timestamp": "2026-06-06T10:39:41.286378", "user_id": "\\x53596c3ad3a132acddabd4d83338027a70b251546b52a30e2174e1b06e113e2a", "event_type": "DONATION_STATUS_CHANGE", "metadata": {"new_status": "eligible", "reason_comment": "urgent"}}
+{"timestamp": "2026-06-06T10:41:20.797054", "user_id": "123", "event_type": "USER_REGISTRATION", "metadata": {"role": "dev", "status": "Active"}}
